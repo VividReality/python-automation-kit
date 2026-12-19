@@ -113,7 +113,7 @@ The tests use `unittest` from the standard library.
 python -B -m unittest -v
 ```
 
-Measured on Windows 11 with Python 3.13.2: 36 tests, all passing, in about 2.5 seconds. 28 tests came over with the original kit; 8 were added for this release (log output redaction, tampered-body and oversized-body rejection, retry callback and delay cap, the project scaffolder, and a smoke test of the example). The CI workflow (Ubuntu and Windows, Python 3.11 to 3.13) has not run yet; it will on the first push.
+Measured on Windows 11 with Python 3.13.2: 36 tests, all passing, in about 2.5 seconds. 28 tests came over with the original kit; 8 were added for this release (log output redaction, tampered-body and oversized-body rejection, retry callback and delay cap, the project scaffolder, and a smoke test of the example). CI runs the same suite and the example on Ubuntu and Windows with Python 3.11, 3.12 and 3.13.
 
 ## Project layout
 
