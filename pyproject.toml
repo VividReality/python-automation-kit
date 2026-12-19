@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autokit"
+version = "0.2.0"
+description = "Standard-library building blocks for small automation services: retries, idempotency, dead-letter queue, webhook signing."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Dayshaun (VividReality)" }]
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Source = "https://github.com/VividReality/python-automation-kit"
+
+[tool.setuptools.packages.find]
+include = ["autokit*"]
