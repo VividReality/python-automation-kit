@@ -147,7 +147,7 @@ tests/
 
 ## How this was built
 
-The code in this repository was largely written by AI agents (Claude Code) under my direction. I decided the scope, specified how each part should behave, reviewed the output, ran the tests and rejected changes that were wrong. The kit started as shared groundwork for my own small automation projects; this repository is a cleaned, generic copy of it.
+The code in this repository was largely written by AI agents (Claude Code) under my direction. I decided the scope, specified how each part should behave, reviewed the output and the test results, and rejected changes that were wrong. The kit started as shared groundwork for my own small automation projects; this repository is a cleaned, generic copy of it.
 
 ## License
 
